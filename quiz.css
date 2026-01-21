@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+  background: #eef2f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background:lightblue;
+  padding: 25px;
+  width: 400px;
+  border-radius: 10px;
+}
+
+#options button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+}
+
+button:hover {
+  background: #007bff;
+  color: white;
+}

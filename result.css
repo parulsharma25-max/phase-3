@@ -1,0 +1,27 @@
+body {
+  font-family: Arial;
+background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: lightblue;
+  padding: 30px;
+  width: 350px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+button {
+     padding: 10px ; 
+    margin-top: 15px;
+     font-size: 16px; 
+     cursor: pointer; 
+    }
+button:hover { 
+    background-color: #007bff;
+     color: white;
+}
